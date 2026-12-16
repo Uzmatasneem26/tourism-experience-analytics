@@ -1,0 +1,5 @@
+Fixed AttractionCityId (1/2/3 -> Bali/Malang/Yogyakarta CityIds 3013/3156/3296)
+Removed 3722 duplicate transactions
+Dropped 0 rows with missing/out-of-range Rating
+Filled missing user geography with 'Unknown' in 36 rows
+Master table: 49208 rows x 27 cols

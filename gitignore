@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Notebooks and tool caches
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Logs and temporary files
+*.log
+~$*.xlsx
+
+# Generated database (rebuild with: python src/prepare_data.py)
+data/processed/tourism.db
+
+# Deliberately NOT ignored, because the deployed app reads them:
+#   data/processed/master.csv
+#   models/*.joblib
+#   reports/*.csv

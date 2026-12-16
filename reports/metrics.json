@@ -1,0 +1,4 @@
+{
+  "regression_best": "LightGBM",
+  "classification_best": "LogisticRegression"
+}

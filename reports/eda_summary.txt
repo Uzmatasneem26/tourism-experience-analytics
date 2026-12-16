@@ -1,0 +1,7 @@
+Rows: 49208  Users: 33530  Attractions: 30
+Mean rating: 4.16
+Chi-square (UserContinent vs VisitMode): chi2=2434.1, p=0.0000
+ANOVA (Rating across AttractionType): F=230.9, p=0.0000
+Most visited city: Bali
+Most common visit mode: Couples
+Best rated type: Water Parks

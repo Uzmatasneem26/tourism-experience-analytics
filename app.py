@@ -170,10 +170,12 @@ if page == "🏠 Overview":
 # ================================================================ TRIP PLANNER
 elif page == "🎯 Trip Planner":
     st.subheader("Plan a trip")
+    # Outside the form so the city list refreshes as soon as the country changes
+    c1, c2 = st.columns(2)
+    country = c1.selectbox("Your country", sorted(df.UserCountry.dropna().unique()))
+    city = c2.selectbox("Your city", sorted(df[df.UserCountry == country].UserCity.dropna().unique()))
     with st.form("trip"):
-        c1, c2, c3 = st.columns(3)
-        country = c1.selectbox("Your country", sorted(df.UserCountry.dropna().unique()))
-        city = c2.selectbox("Your city", sorted(df[df.UserCountry == country].UserCity.dropna().unique()))
+        c3 = st.container()
         dest_city = c3.selectbox("Destination city", sorted(df.AttractionCity.dropna().unique()))
         c4, c5, c6 = st.columns(3)
         year = c4.number_input("Visit year", 2015, 2035, 2026)
